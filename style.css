@@ -249,8 +249,8 @@ body {
 }
 
 /* Each initial is filled with its person's photo. */
-.photo-letter.cam { background-image: url("images/cam.jpg"); }
-.photo-letter.travis { background-image: url("images/travis.jpg"); }
-.photo-letter.hana { background-image: url("images/hana.jpg"); }
-.photo-letter.reilyn { background-image: url("images/reilyn.jpg"); }
-.photo-letter.sam { background-image: url("images/sam.jpg"); }
+.photo-letter.cam { background-image: url("cam.jpeg"); }
+.photo-letter.travis { background-image: url("travis.jpeg"); }
+.photo-letter.hana { background-image: url("hanna.jpeg"); }
+.photo-letter.reilyn { background-image: url("reilyn.jpeg"); }
+.photo-letter.sam { background-image: url("sam.jpeg"); }
