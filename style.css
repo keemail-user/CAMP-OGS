@@ -138,7 +138,7 @@ body {
   transform-origin: top center;
   background:
     radial-gradient(ellipse at 50% 45%, rgba(237, 23, 23, .13), transparent 67%);
-  clip-path: inset(0 0 calc((1 - var(--progress)) * 100%) 0);
+  clip-path: none;
   pointer-events: auto;
 }
 
@@ -173,10 +173,12 @@ body {
 .initial-link span {
   position: relative;
   z-index: 1;
-  font-size: clamp(10rem, 23vw, 22rem);
-  line-height: .8;
-  transform: scaleY(calc(.35 + var(--progress) * .65));
-  transform-origin: top center;
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-size: clamp(5rem, 13vw, 12rem);
+  line-height: 1;
+  transform: none;
   color: transparent;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1.5px rgba(237, 23, 23, .85);
@@ -230,8 +232,8 @@ body {
     gap: .1rem;
     bottom: 18vh;
   }
-  .initial-link { height: 27vh; }
-  .initial-link span { font-size: clamp(3.4rem, 17vw, 6.8rem); transform: scaleX(.78) scaleY(calc(.35 + var(--progress) * .65)); }
+  .initial-link { height: 30vh; }
+  .initial-link span { font-size: clamp(2.7rem, 13vw, 5rem); }
 }
 
 @media (prefers-reduced-motion: reduce) {
