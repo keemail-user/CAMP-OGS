@@ -177,10 +177,15 @@ body {
   line-height: .8;
   transform: scaleY(calc(.35 + var(--progress) * .65));
   transform-origin: top center;
-  text-shadow:
-    0 0 2px #ff4a4a,
-    0 0 12px rgba(237, 23, 23, .75),
-    0 0 28px rgba(237, 23, 23, .3);
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.5px rgba(237, 23, 23, .85);
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 0 12px rgba(237, 23, 23, .55));
   transition: filter .2s ease;
 }
 
@@ -240,3 +245,10 @@ body {
   }
   .paint-fall { display: none; }
 }
+
+/* Each initial is filled with its person's photo. */
+.photo-letter.cam { background-image: url("images/cam.jpg"); }
+.photo-letter.travis { background-image: url("images/travis.jpg"); }
+.photo-letter.hana { background-image: url("images/hana.jpg"); }
+.photo-letter.reilyn { background-image: url("images/reilyn.jpg"); }
+.photo-letter.sam { background-image: url("images/sam.jpg"); }
