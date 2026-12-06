@@ -173,7 +173,7 @@ body {
 .initial-link span {
   position: relative;
   z-index: 1;
-  font-size: clamp(7rem, 19vw, 17rem);
+  font-size: clamp(10rem, 23vw, 22rem);
   line-height: .8;
   transform: scaleY(calc(.35 + var(--progress) * .65));
   transform-origin: top center;
@@ -231,7 +231,7 @@ body {
     bottom: 18vh;
   }
   .initial-link { height: 30vh; }
-  .initial-link span { font-size: clamp(4.6rem, 19vw, 8rem); }
+  .initial-link span { font-size: 24vw; transform: scaleX(.78) scaleY(calc(.35 + var(--progress) * .65)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
