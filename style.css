@@ -231,7 +231,7 @@ body {
     bottom: 18vh;
   }
   .initial-link { height: 27vh; }
-  .initial-link span { font-size: 24vw; transform: scaleX(.78) scaleY(calc(.35 + var(--progress) * .65)); }
+  .initial-link span { font-size: clamp(3.4rem, 17vw, 6.8rem); transform: scaleX(.78) scaleY(calc(.35 + var(--progress) * .65)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
