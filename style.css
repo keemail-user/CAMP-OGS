@@ -247,34 +247,3 @@ body {
   }
   .paint-fall { display: none; }
 }
-
-
-/* Persistent shortcut to the Travis branch */
-.branch-shortcut {
-  position: absolute;
-  z-index: 10;
-  top: 1.5rem;
-  right: 1.5rem;
-  display: inline-flex;
-  align-items: center;
-  gap: .55rem;
-  padding: .75rem 1rem;
-  color: #f1e9e9;
-  background: rgba(18, 18, 18, .88);
-  border: 1px solid rgba(237, 23, 23, .8);
-  text-decoration: none;
-  font: 700 .72rem/1 sans-serif;
-  letter-spacing: .16em;
-  box-shadow: 0 0 18px rgba(237, 23, 23, .16);
-  transition: background .2s ease, color .2s ease, box-shadow .2s ease;
-}
-.branch-shortcut span { color: #ed1717; font-size: 1rem; }
-.branch-shortcut:hover, .branch-shortcut:focus-visible {
-  color: #fff;
-  background: #650b12;
-  box-shadow: 0 0 24px rgba(237, 23, 23, .35);
-  outline: none;
-}
-@media (max-width: 650px) {
-  .branch-shortcut { top: 1rem; right: 1rem; padding: .65rem .8rem; font-size: .65rem; }
-}
