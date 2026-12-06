@@ -163,3 +163,33 @@ body {
   .cross-two { right: 3%; top: 18%; }
   .footer { font-size: 8px; letter-spacing: .08em; }
 }
+
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 30px auto 0;
+  padding: 15px 22px;
+  border: 2px solid #d10b25;
+  color: #f3e9e9;
+  background: rgba(160, 0, 18, .16);
+  font-family: 'Roboto Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-decoration: none;
+  transform: rotate(-1deg);
+  box-shadow: 5px 5px 0 #3c0009, 0 0 20px rgba(209, 11, 37, .16);
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.card-link span { color: #ff334b; font-size: 17px; }
+.card-link:hover, .card-link:focus-visible {
+  background: #a00012;
+  transform: rotate(0deg) scale(1.04);
+  box-shadow: 0 0 26px rgba(209, 11, 37, .32);
+  outline: none;
+}
+@media (max-width: 600px) {
+  .card-link { font-size: 9px; padding: 13px 14px; letter-spacing: .07em; }
+}
