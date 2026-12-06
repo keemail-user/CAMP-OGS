@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b13">
+  <title>Camden | CAMP OG'S</title>
+  <style>
+    :root{--olive:#66704b;--olive-dark:#252d20;--tan:#c6b995;--ink:#10130f;--paper:#e7e1d1;--red:#a62c2c}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 50% 0%,#3b4630 0,#1a2118 38%,#0d100d 100%);color:var(--paper);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+    .wrap{width:min(960px,92vw);margin:auto;padding:28px 0 64px}
+    .topline{display:flex;justify-content:space-between;align-items:center;color:#b9c0a6;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid #59634a;padding-bottom:14px}
+    .hero{text-align:center;padding:34px 0 20px}
+    .seal{width:142px;height:142px;margin:0 auto 20px;border-radius:50%;border:5px double #c8c1a3;background:radial-gradient(circle,#5e6949 0 48%,#242c20 49% 68%,#11160f 69%);display:grid;place-items:center;box-shadow:0 0 0 7px #171d14,0 0 28px #000;animation:spin 22s linear infinite}
+    .seal-inner{width:108px;height:108px;border:1px solid #c8c1a3;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#f0e9d7;text-align:center;font-weight:900;line-height:1.05}
+    .seal-inner strong{font-size:1.6rem;letter-spacing:.06em}.seal-inner span{font-size:.57rem;letter-spacing:.16em;margin-top:5px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .eyebrow{font-size:.72rem;letter-spacing:.3em;color:#c3c9b0;text-transform:uppercase}
+    h1{font-size:clamp(2.5rem,8vw,5.6rem);line-height:.9;margin:12px 0 8px;letter-spacing:-.055em;text-transform:uppercase;color:#eee8d8;text-shadow:3px 4px 0 #303a29}
+    .codename{font-size:clamp(1rem,3vw,1.45rem);letter-spacing:.22em;color:#b9c69b;font-weight:800}
+    .rule{height:1px;background:linear-gradient(90deg,transparent,#687451,transparent);margin:28px 0}
+    .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.85fr);gap:26px;align-items:center}
+    .copy h2{font-size:1.1rem;letter-spacing:.16em;text-transform:uppercase;color:#c6cdb5;margin:0 0 12px}
+    .copy p{color:#c6c5b8;line-height:1.65;margin:0}
+    .speedy{display:flex;align-items:center;justify-content:center;min-height:290px;background:linear-gradient(145deg,#303b29,#171d15);border:1px solid #66704b;border-radius:10px;padding:18px;overflow:hidden}
+    .speedy img{display:block;max-height:280px;max-width:100%;object-fit:contain;filter:drop-shadow(0 12px 12px #0009)}
+    .card-link{display:inline-flex;align-items:center;justify-content:center;margin-top:22px;padding:14px 22px;background:#a62c2c;color:#fff;text-decoration:none;font-weight:900;letter-spacing:.1em;text-transform:uppercase;border:1px solid #d47a70;box-shadow:4px 4px 0 #0a0d09;transition:transform .15s,background .15s}
+    .card-link:hover{transform:translateY(-2px);background:#c13b35}
+    .footer{margin-top:42px;text-align:center;color:#89917b;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase}
+    @media(max-width:650px){.feature{grid-template-columns:1fr}.speedy{min-height:240px}.speedy img{max-height:245px}.topline{font-size:.6rem}}
+    @media(prefers-reduced-motion:reduce){.seal{animation:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topline"><span>CAMP OG'S</span><span>Personnel file · 001</span></div>
+    <header class="hero">
+      <div class="seal" role="img" aria-label="Spinning New Smyrna Beach Cudas cross country inspired emblem">
+        <div class="seal-inner"><strong>NSBHS</strong><span>CUDAS · XC</span></div>
+      </div>
+      <div class="eyebrow">New Smyrna Beach High School</div>
+      <h1>Camden</h1>
+      <div class="codename">CODENAME: SPEEDY GONZALES</div>
+    </header>
+    <div class="rule"></div>
+    <section class="feature" aria-label="Camden tribute">
+      <div class="copy">
+        <h2>Field notes</h2>
+        <p>Fast. Unpredictable. A CAMP OG. This file is dedicated to Camden — better known as Speedy Gonzales.</p>
+        <a class="card-link" href="https://pokecardmaker.net/card/antihacker/speedy-gonzales-3i3xz3bly" target="_blank" rel="noopener noreferrer">Buy Cam's Card ↗</a>
+      </div>
+      <div class="speedy">
+        <img src="https://www.kindpng.com/picc/m/315-3157207_transparent-speedy-gonzales-png-png-download.png" alt="Speedy Gonzales cartoon character" loading="lazy">
+      </div>
+    </section>
+    <div class="footer">CAMP OG'S · Camden archive</div>
+  </main>
+</body>
+</html>
