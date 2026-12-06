@@ -117,7 +117,7 @@ body {
   z-index: 3;
   left: 50%;
   bottom: 15vh;
-  width: min(92vw, 1400px);
+  width: min(96vw, 1600px);
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(.35rem, 2vw, 2rem);
@@ -173,7 +173,7 @@ body {
 .initial-link span {
   position: relative;
   z-index: 1;
-  font-size: clamp(5rem, 13vw, 12rem);
+  font-size: clamp(7rem, 19vw, 17rem);
   line-height: .8;
   transform: scaleY(calc(.35 + var(--progress) * .65));
   transform-origin: top center;
@@ -230,8 +230,8 @@ body {
     gap: .1rem;
     bottom: 18vh;
   }
-  .initial-link { height: 23vh; }
-  .initial-link span { font-size: clamp(3.1rem, 13vw, 6rem); }
+  .initial-link { height: 30vh; }
+  .initial-link span { font-size: clamp(4.6rem, 19vw, 8rem); }
 }
 
 @media (prefers-reduced-motion: reduce) {
