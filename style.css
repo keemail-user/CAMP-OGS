@@ -127,10 +127,10 @@ body {
 .initial-link {
   position: relative;
   min-width: 0;
-  height: clamp(145px, 27vh, 300px);
+  height: clamp(190px, 36vh, 380px);
   display: grid;
   place-items: center;
-  overflow: hidden;
+  overflow: visible;
   color: var(--red);
   text-decoration: none;
   opacity: var(--progress);
@@ -230,7 +230,7 @@ body {
     gap: .1rem;
     bottom: 18vh;
   }
-  .initial-link { height: 30vh; }
+  .initial-link { height: 27vh; }
   .initial-link span { font-size: 24vw; transform: scaleX(.78) scaleY(calc(.35 + var(--progress) * .65)); }
 }
 
