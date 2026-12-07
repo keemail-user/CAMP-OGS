@@ -220,3 +220,29 @@ footer a { color: var(--sage); text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+
+.card-art-link {
+  display: block;
+  width: min(300px, 100%);
+  justify-self: center;
+  border-radius: 17px;
+  line-height: 0;
+  transform: rotate(3deg);
+  transition: transform .25s ease, filter .25s ease;
+}
+.card-art-link:hover, .card-art-link:focus-visible {
+  transform: rotate(0deg) translateY(-5px);
+  filter: drop-shadow(0 25px 35px rgba(0,0,0,.42));
+}
+.card-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 13px;
+  border: 1px solid rgba(201,196,183,.65);
+  box-shadow: 0 24px 60px rgba(0,0,0,.3);
+}
+@media (max-width: 760px) {
+  .card-art-link { width: min(280px, 78%); }
+}
