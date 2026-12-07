@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Caveat:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Patrick+Hand&family=Permanent+Marker&display=swap');
 :root{--bg:#080b16;--panel:#101629;--panel2:#151d34;--ink:#f4f5ff;--muted:#a4acc4;--blue:#63d7ff;--violet:#a98cff;--lime:#d6ff70;--line:rgba(184,202,255,.18)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E")}
 a{color:inherit}.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-bottom:1px solid var(--line);position:relative;z-index:2}.back-link{text-decoration:none;font:500 11px 'DM Mono',monospace;letter-spacing:.12em;color:var(--blue)}.file-mark,.eyebrow,.role-tag,.card-no,.case-label,.panel-label,.meter-labels,.status-top,.energy-side span,.energy-side small{font:500 10px 'DM Mono',monospace;letter-spacing:.15em}.file-mark{color:#75809e}
@@ -11,7 +11,7 @@ footer{border-top:1px solid var(--line);padding:28px 6vw;display:flex;justify-co
 
 
 /* JADE'S MESSY SCRAPBOOK REDESIGN */
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Permanent+Marker&family=Patrick+Hand&family=DM+Mono:wght@400;500&display=swap');
+
 :root{--bg:#f4ead8;--panel:#fff9ec;--panel2:#f7e6e9;--ink:#292431;--muted:#746b72;--blue:#e45d91;--violet:#9272b8;--lime:#e4b94e;--line:rgba(61,45,55,.2)}
 *{box-sizing:border-box}
 body{background-color:#f1e5d2;color:var(--ink);font-family:'Patrick Hand',cursive;background-image:radial-gradient(rgba(100,72,55,.14) .7px,transparent .7px),linear-gradient(115deg,rgba(255,255,255,.32),transparent 55%);background-size:7px 7px,100% 100%}
