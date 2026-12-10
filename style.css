@@ -33,3 +33,30 @@ h1 span{color:#d9a83d}
 .medal{text-align:center;font-size:28px}
 footer{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #78602b;padding-top:18px;color:#b9a978;font:10px 'DM Mono',monospace;letter-spacing:.08em}
 @media(max-width:700px){.hero{grid-template-columns:1fr;padding:38px 7%;text-align:center}.trophy-wrap{margin-top:25px}.seal{margin-left:auto;margin-right:auto}.award{grid-template-columns:32px 1fr 34px;gap:10px;padding:20px 8px}.award h2{font-size:18px}footer{flex-direction:column}.laurel{right:5%}}
+
+
+/* Sam's Monster Energy photo collection */
+.monster-section{margin:72px 0 65px;padding:35px 4%;border:1px solid #88702f;background:linear-gradient(135deg,#26251d,#17140c 65%);position:relative;overflow:hidden}
+.monster-section:before{content:"";position:absolute;inset:10px;border:1px solid #b9a97833;pointer-events:none}
+.monster-heading{position:relative;z-index:1;max-width:560px}
+.monster-heading h2{font:900 clamp(38px,7vw,70px)/.95 'Playfair Display',serif;letter-spacing:-.04em;color:#f5e8b8;margin:18px 0}
+.monster-heading h2 em{color:#c9d6d3;font-style:normal;text-shadow:2px 3px #58615b}
+.monster-heading p{color:#cbbd98;line-height:1.6}
+.monster-gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:17px;align-items:center;margin:35px 0 25px;position:relative}
+.monster-can{margin:0;padding:10px 10px 27px;background:linear-gradient(145deg,#f5f5f0,#bfc4c0 48%,#f8f8f4);box-shadow:0 10px 22px #0009;border:1px solid #fff;position:relative}
+.monster-can img{display:block;width:100%;height:100%;max-height:230px;object-fit:contain;background:#fff}
+.monster-can figcaption{position:absolute;bottom:7px;left:5px;right:5px;text-align:center;color:#26302c;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.can-main{grid-column:1/4;transform:rotate(-4deg)}
+.can-box{grid-column:4/8;transform:rotate(2deg)}
+.can-case{grid-column:8/13;transform:rotate(-2deg)}
+.can-stack{grid-column:2/6;transform:rotate(2deg)}
+.can-ad{grid-column:6/10;transform:rotate(-3deg)}
+.can-extra{grid-column:10/13;transform:rotate(4deg)}
+.monster-footnote{border-top:1px dashed #9d843f;padding-top:17px;text-align:center;color:#d5bf7c;font:10px 'DM Mono',monospace;letter-spacing:.1em;line-height:1.7}
+@media(max-width:700px){
+ .monster-section{padding:28px 5%;margin:50px 0}
+ .monster-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .monster-can{grid-column:auto!important;transform:rotate(var(--tilt,2deg))}
+ .monster-can img{max-height:185px}
+ .can-main{--tilt:-3deg}.can-box{--tilt:2deg}.can-case{--tilt:-2deg}.can-stack{--tilt:3deg}.can-ad{--tilt:-2deg}.can-extra{--tilt:2deg}
+}
