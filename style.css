@@ -60,3 +60,15 @@ footer{display:flex;justify-content:space-between;gap:15px;border-top:1px solid 
  .monster-can img{max-height:185px}
  .can-main{--tilt:-3deg}.can-box{--tilt:2deg}.can-case{--tilt:-2deg}.can-stack{--tilt:3deg}.can-ad{--tilt:-2deg}.can-extra{--tilt:2deg}
 }
+
+
+/* Sam's official collectible card */
+.sam-card-section{display:grid;grid-template-columns:1fr minmax(220px,340px);gap:55px;align-items:center;margin:65px auto;padding:38px 6%;border-top:1px solid #a78335;border-bottom:1px solid #a78335;background:linear-gradient(110deg,#292315aa,transparent)}
+.sam-card-copy h2{font:900 clamp(38px,6vw,66px)/.95 'Playfair Display',serif;letter-spacing:-.04em;color:#f5e8b8;margin:17px 0}
+.sam-card-copy h2 em{font-style:normal;color:#d7b75f}
+.sam-card-copy p{max-width:420px;color:#cbbd98;line-height:1.7}
+.sam-card-link{display:inline-block;margin-top:13px;padding:12px 17px;background:linear-gradient(90deg,#fff1a4,#c18b27);color:#211909;text-decoration:none;font:11px 'DM Mono',monospace;letter-spacing:.08em;box-shadow:4px 4px 0 #0008}
+.sam-card-art{display:block;justify-self:center;width:min(100%,300px);padding:9px;background:linear-gradient(145deg,#fff3ad,#b77b18,#fff0a0);box-shadow:0 16px 35px #000b;transform:rotate(2deg);transition:transform .2s,box-shadow .2s}
+.sam-card-art:hover{transform:rotate(0) scale(1.025);box-shadow:0 20px 40px #000c}
+.sam-card-art img{display:block;width:100%;height:auto}
+@media(max-width:700px){.sam-card-section{grid-template-columns:1fr;gap:28px;text-align:center;padding:30px 7%}.sam-card-copy p{margin-left:auto;margin-right:auto}.sam-card-art{width:min(78%,300px)}}
