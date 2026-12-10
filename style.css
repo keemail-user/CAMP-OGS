@@ -215,3 +215,97 @@ body {
   outline: 2px solid #ff334b;
   outline-offset: 4px;
 }
+
+
+/* Expanded Travis profile board */
+.profile-board {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 34px 0 18px;
+  position: relative;
+}
+.section-heading {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 10px 24px;
+  padding: 0 0 24px;
+  border-bottom: 1px solid #54202a;
+  margin-bottom: 22px;
+}
+.tag, .note-index { color: #d10b25; font-size: 10px; letter-spacing: .2em; font-weight: 700; }
+.section-heading h2 {
+  grid-column: 1; margin: 0; font-family: 'Black Ops One', Impact, sans-serif;
+  font-size: clamp(32px, 6vw, 66px); line-height: .96; letter-spacing: -.035em;
+  transform: rotate(-1deg); text-shadow: 3px 3px 0 #48000b;
+}
+.section-heading h2 em { color: #b90b22; font-style: normal; }
+.side-note {
+  grid-column: 2; grid-row: 2; color: #766b69; font-size: 9px;
+  letter-spacing: .12em; transform: rotate(3deg);
+}
+.profile-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; }
+.note {
+  position: relative; min-height: 190px; padding: 22px; overflow: hidden;
+  border: 1px solid #48202a;
+  background: linear-gradient(135deg, rgba(130,0,18,.12), transparent 55%),
+    repeating-linear-gradient(0deg, transparent 0 27px, rgba(255,255,255,.018) 28px), #101010;
+  box-shadow: 5px 5px 0 #050505;
+}
+.note::after {
+  content: ""; position: absolute; width: 90px; height: 5px; right: -20px; top: 18px;
+  background: #a00012; transform: rotate(38deg); opacity: .8;
+}
+.note-main { grid-column: span 3; transform: rotate(-.6deg); }
+.note-code { grid-column: span 3; transform: rotate(.5deg); }
+.note-creative { grid-column: span 2; transform: rotate(.4deg); }
+.note-faith { grid-column: span 2; transform: rotate(-.5deg); }
+.note-memory { grid-column: span 2; transform: rotate(.7deg); }
+.note h3 {
+  margin: 18px 0 10px; color: #eee5e3; font-family: 'Black Ops One', Impact, sans-serif;
+  font-size: clamp(18px, 2.5vw, 26px); line-height: 1.08;
+}
+.note p { max-width: 520px; margin: 0; color: #aaa09e; font-size: 12px; line-height: 1.8; }
+.scribble, .margin-note {
+  display: inline-block; margin-top: 18px; color: #e31a35;
+  font-family: 'Permanent Marker', cursive; font-size: 17px; transform: rotate(-4deg);
+}
+.mini-terminal { margin-top: 17px; border: 1px solid #3e272b; background: #070909; color: #aaa; font-size: 10px; }
+.terminal-top {
+  display: flex; align-items: center; gap: 5px; padding: 7px 9px;
+  border-bottom: 1px solid #342126; color: #76686a; font-size: 8px; letter-spacing: .12em;
+}
+.terminal-top i { width: 6px; height: 6px; border-radius: 50%; background: #a00012; }
+.terminal-top span { margin-left: auto; }
+.mini-terminal pre { margin: 0; padding: 10px; line-height: 1.7; white-space: pre-wrap; font: inherit; }
+.mini-terminal b, .cursor { color: #e21a35; }
+.cursor { animation: blink 1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+.stamp {
+  position: absolute; right: 14px; bottom: 13px; padding: 8px 10px;
+  border: 2px solid #a00012; color: #d10b25; font-family: 'Black Ops One', sans-serif;
+  font-size: 10px; line-height: 1.1; text-align: center; transform: rotate(8deg); opacity: .85;
+}
+.big-cross { position: absolute; right: 20px; bottom: -18px; color: #a00012; font: 112px Georgia, serif; opacity: .23; }
+.margin-note { position: absolute; right: 15px; bottom: 12px; font-size: 15px; }
+.bottom-strip {
+  display: flex; justify-content: space-between; gap: 12px; margin-top: 25px; padding: 13px 4px;
+  border-top: 1px solid #54202a; border-bottom: 1px solid #54202a;
+  color: #817674; font-size: 9px; letter-spacing: .16em;
+}
+.bottom-strip span:last-child { color: #d10b25; font-size: 15px; }
+@media (max-width: 680px) {
+  .profile-grid { grid-template-columns: 1fr 1fr; gap: 11px; }
+  .note-main, .note-code { grid-column: span 2; }
+  .note-creative, .note-faith, .note-memory { grid-column: span 1; }
+  .note { padding: 16px; min-height: 210px; }
+  .note p { font-size: 11px; }
+  .section-heading { grid-template-columns: 1fr; }
+  .side-note { grid-column: 1; grid-row: auto; }
+  .bottom-strip { font-size: 7px; letter-spacing: .08em; }
+}
+@media (max-width: 420px) {
+  .profile-grid { grid-template-columns: 1fr; }
+  .note-main, .note-code, .note-creative, .note-faith, .note-memory { grid-column: span 1; }
+  .note { min-height: 0; }
+}
